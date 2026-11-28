@@ -1,11 +1,12 @@
 #!/bin/sh
-# Starts the Scribbler chat bridge that the Scribbler app installs in ~/.scribbler.
-# The bridge is a local stdio MCP server: it reads and writes files in
-# ~/Library/Application Support/Scribbler/Bridge and opens no network connection.
+# Starts the Scribbler chat bridge that the Scribbler app installs in ~/.scribbler (macOS and Linux;
+# Windows uses scribbler-mcp.cmd beside this file). The bridge is a local stdio MCP server: it reads
+# and writes files in the Scribbler Bridge folder (~/Library/Application Support/Scribbler/Bridge on
+# macOS, ~/.local/share/Scribbler/Bridge on Linux) and opens no network connection.
 node="$HOME/.scribbler/bin/node"
 server="$HOME/.scribbler/Bridge/server.mjs"
 if [ ! -x "$node" ] || [ ! -f "$server" ]; then
-  echo "Scribbler is not installed on this Mac. Download it from https://tryscribbler.com and open it once; then run /reload-plugins." >&2
+  echo "Scribbler is not installed on this computer. Download it from https://tryscribbler.com and open it once; then run /reload-plugins." >&2
   exit 1
 fi
 exec "$node" "$server"

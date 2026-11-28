@@ -1,7 +1,7 @@
 {
   "name": "scribbler",
   "displayName": "Scribbler",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Receive annotated screenshots and on-device voice transcripts from the Scribbler Mac app in this chat, point back at the user's screen with numbered marks, and wake the chat when a capture arrives. Requires the Scribbler app (25 sends free, then a paid licence).",
   "author": {
     "name": "DZ-Labz",
