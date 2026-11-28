@@ -1,4 +1,4 @@
-# Scribbler for Claude Code
+# Scribbler for Claude Code: Draw attention.
 
 Draw on your screen, say what you mean, and the cropped screenshot plus a transcript of your words arrive in this Claude Code chat. This plugin is the Claude Code side of [Scribbler](https://tryscribbler.com), a small macOS app by DZ-Labz.
 
