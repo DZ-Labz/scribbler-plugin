@@ -1,0 +1,31 @@
+{
+  "name": "scribbler",
+  "displayName": "Scribbler",
+  "version": "1.3.0",
+  "description": "Receive annotated screenshots and on-device voice transcripts from the Scribbler Mac app in this chat, point back at the user's screen with numbered marks, and wake the chat when a capture arrives. Requires the Scribbler app (25 sends free, then a paid licence).",
+  "author": {
+    "name": "DZ-Labz",
+    "url": "https://tryscribbler.com"
+  },
+  "homepage": "https://tryscribbler.com",
+  "repository": "https://github.com/DZ-Labz/scribbler-plugin",
+  "license": "MIT",
+  "keywords": [
+    "screenshot",
+    "annotation",
+    "voice",
+    "feedback",
+    "ui",
+    "macos"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/DZ-Labz/scribbler-plugin#readme",
+  "supportUrl": "https://tryscribbler.com/#faq",
+  "privacyPolicyUrl": "https://tryscribbler.com/privacy",
+  "termsOfServiceUrl": "https://tryscribbler.com/terms",
+  "mcpServers": {
+    "scribbler": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/bin/scribbler-mcp"
+    }
+  }
+}

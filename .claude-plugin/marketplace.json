@@ -1,0 +1,14 @@
+{
+  "name": "dz-labz-scribbler",
+  "owner": {
+    "name": "DZ-Labz",
+    "url": "https://tryscribbler.com"
+  },
+  "plugins": [
+    {
+      "name": "scribbler",
+      "source": "./"
+    }
+  ],
+  "description": "Scribbler for Claude Code: receive annotated screenshots and voice notes from the Scribbler Mac app."
+}
